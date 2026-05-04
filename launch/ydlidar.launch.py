@@ -42,12 +42,12 @@ def generate_launch_description():
     rviz2_node = Node(package='rviz2',
                     executable='rviz2',
                     name='rviz2',
-                    # arguments=['-d', rviz_config_file],
+                    arguments=['-d', rviz_config_file],
                     )
 
     return LaunchDescription([
         params_declare,
         driver_node,
         tf2_node,
-        rviz2_node,
+        # rviz2_node,
     ])
