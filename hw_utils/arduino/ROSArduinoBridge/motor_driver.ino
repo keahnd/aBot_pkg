@@ -57,6 +57,8 @@
   }
 #elif defined L298_MOTOR_DRIVER
   void initMotorController() {
+    // NOTE: No pinMode(OUTPUT) on the enable pins, so these just turn on input pull-ups.
+    // Works on aBot (L298 enable jumpers likely fitted, tested OK). Leave as-is.
     digitalWrite(RIGHT_MOTOR_ENABLE, HIGH);
     digitalWrite(LEFT_MOTOR_ENABLE, HIGH);
   }
